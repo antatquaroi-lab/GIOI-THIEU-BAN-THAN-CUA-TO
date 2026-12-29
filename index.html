@@ -5,9 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Trang cá nhân của Nguyễn Quốc Ân">
     <title>Nguyễn Quốc Ân | Trang cá nhân</title>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
     <style>
         :root {
             --bg: #0b0e0c;
@@ -17,27 +19,33 @@
             --muted: #a0a99f;
             --border: #293229;
         }
+
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
+
         html {
             scroll-behavior: smooth;
         }
+
         body {
             background: var(--bg);
             color: var(--white);
             font-family: 'Be Vietnam Pro', sans-serif;
             line-height: 1.7;
         }
+
         a {
             text-decoration: none;
         }
+
         .container {
             width: min(1100px, 88%);
             margin: auto;
         }
+
         /* MENU */
         nav {
             display: flex;
@@ -51,25 +59,30 @@
             backdrop-filter: blur(12px);
             z-index: 10;
         }
+
         .logo {
             color: var(--green);
             font-size: 26px;
             font-weight: 800;
             letter-spacing: 2px;
         }
+
         nav ul {
             display: flex;
             gap: 25px;
             list-style: none;
         }
+
         nav a {
             color: var(--white);
             font-size: 13px;
             transition: 0.3s;
         }
+
         nav a:hover {
             color: var(--green);
         }
+
         /* TRANG CHỦ */
         .hero {
             min-height: 570px;
@@ -79,24 +92,29 @@
             gap: 50px;
             padding: 75px 0;
         }
+
         .small-title {
             color: var(--green);
             font-size: 12px;
             letter-spacing: 3px;
             font-weight: 700;
         }
+
         .hero h1 {
             font-size: clamp(42px, 7vw, 76px);
             line-height: 1.15;
             margin: 20px 0;
         }
+
         .hero h1 span {
             color: var(--green);
         }
+
         .hero p {
             color: var(--muted);
             max-width: 490px;
         }
+
         .btn {
             display: inline-block;
             margin-top: 28px;
@@ -108,10 +126,12 @@
             font-weight: 700;
             transition: 0.3s;
         }
+
         .btn:hover {
             transform: translateY(-3px);
             background: #d8f5a7;
         }
+
         .hero-image {
             height: 390px;
             background: var(--panel);
@@ -119,59 +139,70 @@
             border-radius: 18px;
             overflow: hidden;
         }
+
         .hero-image img {
             width: 100%;
             height: 100%;
             object-fit: cover;
         }
+
         /* CÁC PHẦN CHUNG */
         section {
             padding: 85px 0;
             border-top: 1px solid var(--border);
             scroll-margin-top: 85px;
         }
+
         .section-number {
             color: var(--green);
             font-size: 12px;
             letter-spacing: 3px;
             margin-bottom: 13px;
         }
+
         h2 {
             font-size: clamp(27px, 4vw, 42px);
             line-height: 1.3;
             margin-bottom: 30px;
         }
+
         /* GIỚI THIỆU */
         .about-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 22px;
         }
+
         .info-card {
             background: var(--panel);
             border: 1px solid var(--border);
             padding: 28px;
             border-radius: 13px;
         }
+
         .info-card p {
             color: var(--muted);
             margin: 9px 0;
         }
+
         .info-card strong {
             color: var(--green);
         }
+
         .quote {
             color: var(--green);
             font-size: 23px;
             font-weight: 700;
             margin: 15px 0;
         }
+
         /* SỞ THÍCH */
         .hobby-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
             gap: 22px;
         }
+
         .hobby-card {
             background: var(--panel);
             border: 1px solid var(--border);
@@ -179,31 +210,38 @@
             overflow: hidden;
             transition: 0.3s;
         }
+
         .hobby-card:hover {
             transform: translateY(-5px);
             border-color: var(--green);
         }
+
         .hobby-card img {
             width: 100%;
             height: 280px;
             object-fit: cover;
             display: block;
         }
+
         .hobby-info {
             padding: 22px;
         }
+
         .hobby-info span {
             color: var(--green);
             font-size: 12px;
         }
+
         .hobby-info h3 {
             margin: 7px 0;
             font-size: 21px;
         }
+
         .hobby-info p {
             color: var(--muted);
             font-size: 13px;
         }
+
         /* ƯỚC MƠ */
         .dream-card {
             background: var(--panel);
@@ -211,22 +249,26 @@
             border-radius: 16px;
             padding: 40px;
         }
+
         .dream-card h3 {
             color: var(--green);
             font-size: clamp(25px, 4vw, 40px);
             margin: 15px 0;
             line-height: 1.3;
         }
+
         .dream-card p {
             color: var(--muted);
             max-width: 700px;
         }
+
         /* VIDEO */
         .video-intro {
             color: var(--muted);
             margin-bottom: 25px;
             max-width: 700px;
         }
+
         .video-frame {
             width: 100%;
             aspect-ratio: 16 / 9;
@@ -234,11 +276,13 @@
             border-radius: 15px;
             overflow: hidden;
         }
+
         .video-frame iframe {
             width: 100%;
             height: 100%;
             border: 0;
         }
+
         .video-caption {
             padding-top: 18px;
             display: flex;
@@ -246,10 +290,58 @@
             gap: 15px;
             flex-wrap: wrap;
         }
+
         .video-caption span {
             color: var(--green);
             font-size: 12px;
         }
+
+        /* CÂU LẠC BỘ */
+        .club-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .club-card {
+            background: var(--panel);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .club-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--green);
+        }
+
+        .club-card img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .club-info {
+            padding: 22px;
+        }
+
+        .club-info span {
+            color: var(--green);
+            font-size: 12px;
+        }
+
+        .club-info h3 {
+            margin: 7px 0;
+            font-size: 21px;
+        }
+
+        .club-info p {
+            color: var(--muted);
+            font-size: 13px;
+        }
+
         /* CHÂN TRANG */
         footer {
             padding: 35px 6%;
@@ -258,48 +350,65 @@
             color: var(--muted);
             font-size: 12px;
         }
+
         footer span {
             color: var(--green);
         }
+
         /* ĐIỆN THOẠI */
         @media (max-width: 700px) {
             nav {
                 flex-direction: column;
                 gap: 13px;
             }
+
             nav ul {
                 gap: 15px;
                 flex-wrap: wrap;
                 justify-content: center;
             }
+
             nav a {
                 font-size: 11px;
             }
+
             .hero {
                 grid-template-columns: 1fr;
                 gap: 30px;
                 padding: 55px 0;
             }
+
             .hero-image {
                 height: 330px;
             }
+
             .about-grid,
-            .hobby-grid {
+            .hobby-grid,
+            .club-grid {
                 grid-template-columns: 1fr;
             }
+
             .hobby-card img {
                 height: 250px;
             }
+
+            .club-card img {
+                height: 250px;
+            }
+
             section {
                 padding: 65px 0;
             }
+
             .dream-card {
                 padding: 25px;
             }
         }
     </style>
 </head>
+
 <body>
+
     <!-- MENU -->
     <nav>
         <div class="logo">ÂN.</div>
@@ -308,9 +417,12 @@
             <li><a href="#sothich">Sở thích</a></li>
             <li><a href="#uocmo">Ước mơ</a></li>
             <li><a href="#video">Video</a></li>
+            <li><a href="#clb">Câu lạc bộ</a></li>
         </ul>
     </nav>
+
     <main class="container">
+
         <!-- TRANG CHỦ -->
         <div class="hero">
             <div>
@@ -328,15 +440,18 @@
                     KHÁM PHÁ THÊM ↗
                 </a>
             </div>
+
             <div class="hero-image">
                 <img src="c899b952-feae-4faf-becc-9aa285552348.jfif"
                      alt="Ảnh Nguyễn Quốc Ân">
             </div>
         </div>
+
         <!-- GIỚI THIỆU -->
         <section id="gioithieu">
             <div class="section-number">01 / GIỚI THIỆU</div>
             <h2>MỘT CHÚT VỀ MÌNH.</h2>
+
             <div class="about-grid">
                 <div class="info-card">
                     <p><strong>Họ và tên:</strong> Nguyễn Quốc Ân</p>
@@ -345,6 +460,7 @@
                     <p><strong>Địa chỉ:</strong> Quảng Ninh</p>
                     <p><strong>Độ tuổi:</strong> 17 YEARS OLD</p>
                 </div>
+
                 <div class="info-card">
                     <p>Quan điểm sống của mình:</p>
                     <div class="quote">
@@ -357,11 +473,14 @@
                 </div>
             </div>
         </section>
+
         <!-- SỞ THÍCH -->
         <section id="sothich">
             <div class="section-number">02 / SỞ THÍCH</div>
             <h2>NHỮNG ĐIỀU MÌNH YÊU THÍCH.</h2>
+
             <div class="hobby-grid">
+
                 <div class="hobby-card">
                     <img src="7a671742-87f1-47a7-950a-828630ef0b48.jfif"
                          alt="Đá bóng">
@@ -371,6 +490,7 @@
                         <p>Tận hưởng những trận bóng cùng bạn bè.</p>
                     </div>
                 </div>
+
                 <div class="hobby-card">
                     <img src="7d212262-8547-4cad-a1d2-8b86e54df037.jfif"
                          alt="Đánh bi-a">
@@ -380,6 +500,7 @@
                         <p>Một chút giải trí và thử thách khả năng tập trung.</p>
                     </div>
                 </div>
+
                 <div class="hobby-card">
                     <img src="3e79f37e-972e-4059-96cc-95efaaf664f7.jfif"
                          alt="Đi lượn ban đêm">
@@ -389,6 +510,7 @@
                         <p>Tận hưởng không khí và ngắm nhìn phố phường.</p>
                     </div>
                 </div>
+
                 <div class="hobby-card">
                     <img src="a0104fcc-bed3-4d42-8fa4-ed196564ce97.jfif"
                          alt="Đi chơi cùng bạn bè">
@@ -398,12 +520,15 @@
                         <p>Lưu giữ những khoảnh khắc vui vẻ bên mọi người.</p>
                     </div>
                 </div>
+
             </div>
         </section>
+
         <!-- ƯỚC MƠ -->
         <section id="uocmo">
             <div class="section-number">03 / MỤC TIÊU TƯƠNG LAI</div>
             <h2>ƯỚC MƠ CỦA MÌNH.</h2>
+
             <div class="dream-card">
                 <div class="small-title">MỤC TIÊU HƯỚNG ĐẾN</div>
                 <h3>HỌC VIỆN CẢNH SÁT NHÂN DÂN</h3>
@@ -414,14 +539,17 @@
                 </p>
             </div>
         </section>
+
         <!-- VIDEO -->
         <section id="video">
             <div class="section-number">04 / NGÔI TRƯỜNG MƠ ƯỚC</div>
             <h2>HỌC VIỆN CẢNH SÁT NHÂN DÂN.</h2>
+
             <p class="video-intro">
                 Cùng tìm hiểu thêm về ngôi trường mà mình mong muốn
                 được học tập và rèn luyện trong tương lai.
             </p>
+
             <div class="video-frame">
                 <iframe
                     src="https://www.youtube.com/embed/YPaHcvP19V0"
@@ -431,19 +559,90 @@
                     allowfullscreen>
                 </iframe>
             </div>
+
             <div class="video-caption">
                 <h3>Giới thiệu Học viện Cảnh sát nhân dân</h3>
                 <span>ƯỚC MƠ TƯƠNG LAI ↗</span>
             </div>
         </section>
+
+        <!-- CÂU LẠC BỘ -->
+        <section id="clb">
+            <div class="section-number">05 / HOẠT ĐỘNG NGOẠI KHÓA</div>
+            <h2>NHỮNG CÂU LẠC BỘ TẠI HÒN GAI.</h2>
+
+            <div class="club-grid">
+
+                <div class="club-card">
+                    <img src="basketball.jpg" alt="CLB Basketball HGai">
+                    <div class="club-info">
+                        <span>01 / SPORTS</span>
+                        <h3>CLB Basketball HGai</h3>
+                        <p>
+                            Nơi kết nối những người có chung niềm đam mê
+                            bóng rổ và tinh thần đồng đội.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="club-card">
+                    <img src="radio.jpg" alt="Radio HGai">
+                    <div class="club-info">
+                        <span>02 / RADIO</span>
+                        <h3>Radio HGai</h3>
+                        <p>
+                            Nơi chia sẻ những câu chuyện, cảm xúc
+                            và lan tỏa thông điệp ý nghĩa.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="club-card">
+                    <img src="truyenthong.jpg" alt="Truyền thông HGai">
+                    <div class="club-info">
+                        <span>03 / MEDIA</span>
+                        <h3>Truyền thông HGai</h3>
+                        <p>
+                            Ghi lại và lan tỏa những hình ảnh,
+                            hoạt động đáng nhớ của trường.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="club-card">
+                    <img src="thanhnien.jpg" alt="Thanh niên xung kích">
+                    <div class="club-info">
+                        <span>04 / VOLUNTEER</span>
+                        <h3>Thanh niên xung kích</h3>
+                        <p>
+                            Năng động, nhiệt huyết và tích cực
+                            tham gia các hoạt động tập thể.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="club-card">
+                    <img src="fishclub.jpg" alt="Hon Gai Fish Club">
+                    <div class="club-info">
+                        <span>05 / COMMUNITY</span>
+                        <h3>Hon Gai Fish Club</h3>
+                        <p>
+                            Nơi kết nối các thành viên có chung
+                            niềm đam mê và sở thích.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
     </main>
+
     <!-- CHÂN TRANG -->
     <footer>
         <p>© 2026 <span>NGUYỄN QUỐC ÂN</span> | TRANG CÁ NHÂN</p>
         <p>Enjoy every moment of life.</p>
     </footer>
+
 </body>
 </html>
-Đã gửi
-Soạn
-Viết cho An Bùi
